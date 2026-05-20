@@ -68,6 +68,8 @@ h1, h2, h3, h4, h5, h6 {
     --fs-h2: 1.8rem;
     --fs-h3: 1.5rem;
 
+    --gap-standard: 20px;
+
     font-family: Raleway, Calibri, sans serif;
 }
 
@@ -75,6 +77,7 @@ h1, h2, h3, h4, h5, h6 {
     display: grid;
     grid-template-columns: 1fr 4fr;
     grid-template-rows: 1fr 2fr 2fr;
+    gap: var(--gap-standard);
 }
 
 .sidebar {
@@ -83,6 +86,9 @@ h1, h2, h3, h4, h5, h6 {
     grid-template-rows: 2fr repeat(12, 1fr) 6fr;
     grid-area: 1 / 1 / -1 / 2;
     background-color: var(--clr-primary);
+    color: var(--clr-neutral);
+    gap: var(--gap-standard);
+    padding-left: var(--gap-standard);
 }
 
 .sidebar .header {
@@ -155,6 +161,8 @@ h1, h2, h3, h4, h5, h6 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-area: 1 / 3 / 2 / 4;
+    background-color: var(--clr-primary);
+    color: var(--clr-neutral);
 }
 
 .board {
@@ -162,18 +170,22 @@ h1, h2, h3, h4, h5, h6 {
     grid-template: 1fr 1fr / 3fr 1fr;
     grid-area: 2 / 2 / -1 / -1;
     background-color: var(--clr-background);
+    gap: var(--gap-standard);
+    padding: var(--gap-standard);
 }
 
 .projects {
     display: grid;
     grid-template-rows: 1fr 19fr;
     grid-area: 1 / 1 / -1 / 2;
+    gap: var(--gap-standard);
 }
 
 .card-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     grid-area: 2 / 1 / 3 / 2;
+    gap: var(--gap-standard);
 }
 
 .card {
