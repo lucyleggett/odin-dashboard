@@ -203,14 +203,7 @@ h3 {
     grid-template-rows: 1fr 19fr;
     grid-area: 1 / 1 / 3 / 2;
     gap: var(--gap-standard);
-}
-
-.projects:has(> :first-child:is(h1)) {
-    grid-area: 1 / 1 / 2 / 2;
-}
-
-.projects:has(> :last-child:is(h1)) {
-    grid-area: 1 / 2 / 2 / 3;
+    overflow: scroll;
 }
 
 .card-container {
@@ -242,7 +235,7 @@ h3 {
     grid-template-rows: 1fr 1fr;
     grid-area: 1 / 2 / 3 / 3;
     gap: var(--gap-standard);
-    overflow: auto;
+    overflow: scroll;
 }
 
 .announcements {
