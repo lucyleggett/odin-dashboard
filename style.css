@@ -62,11 +62,11 @@ h1, h2, h3, h4, h5, h6 {
     --clr-body-font: rgb(128, 128, 128);
 
     --fs-sidebar: 2rem;
-    --fs-body: 1rem;
-    --fs-subtitle: 0.8rem;
-    --fs-h1: 1.8rem;
-    --fs-h2: 1.5rem;
-    --fs-h3: 1.3rem;
+    --fs-body: 1.5vh;
+    --fs-subtitle: 1.3vh;
+    --fs-h1: 3vh;
+    --fs-h2: 2.5vh;
+    --fs-h3: 2vh;
 
     --gap-standard: 20px;
 
@@ -191,8 +191,8 @@ h3 {
 
 .board {
     display: grid;
-    grid-template: 1fr 1fr / 5fr 1fr;
-    grid-area: 2 / 2 / -1 / -1;
+    grid-template: 1fr 1fr / 1fr clamp(25ch, 35%, 300px);
+    grid-area: 2 / 2 / 4 / 3;
     background-color: var(--clr-background);
     gap: var(--gap-standard);
     padding: var(--gap-standard);
@@ -201,7 +201,7 @@ h3 {
 .projects {
     display: grid;
     grid-template-rows: 1fr 19fr;
-    grid-area: 1 / 1 / 2 / 2;
+    grid-area: 1 / 1 / 3 / 2;
     gap: var(--gap-standard);
 }
 
@@ -226,7 +226,6 @@ h3 {
     display: grid;
     grid-template-columns: 15px 1fr;
     background-color: var(--clr-neutral);
-    height: min-content;
 }
 
 .card .accent {
@@ -241,12 +240,21 @@ h3 {
 .news {
     display: grid;
     grid-template-rows: 1fr 1fr;
-    grid-area: 1 / 2 / 2 / 3;
+    grid-area: 1 / 2 / 3 / 3;
+    gap: var(--gap-standard);
+    overflow: auto;
 }
 
 .announcements {
     display: grid;
     grid-area: 1 / 1 / 2 / 2;
+}
+
+.announcements .notices-container {
+    display: grid;
+    grid-area: 2 / 1 / 3 / 2;
+    grid-template-rows: repeat(3, 1fr);
+    gap: var(--gap-standard);
 }
 
 .trending {
