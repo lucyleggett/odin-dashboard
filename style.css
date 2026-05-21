@@ -130,12 +130,16 @@ h3 {
     display: grid;
     grid-template-rows: 1fr 2fr;
     grid-area: 1 / 2 / 2 / -1;
+    gap: var(--gap-standard);
+    padding: var(--gap-standard);
 }
 
 .menu .top-bar {
     display: grid;
     grid-template-columns: 1fr 12fr 2fr 1fr 1fr 3fr;
     grid-area: 1 / 1 / 2 / -1;
+    align-items: center;
+    gap: var(--gap-standard);
 }
 
 .top-bar > #magnify {
@@ -144,6 +148,13 @@ h3 {
 
 .top-bar input {
     grid-area: 1 / 2 / 2 / 3;
+    height: calc(var(--fs-body) + 20px);
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: var(--clr-background);
+    border: 1px solid var(--clr-background);
+    box-shadow: none;
 }
 
 .top-bar > #notifications {
@@ -156,6 +167,8 @@ h3 {
 
 .top-bar h2 {
     grid-area: 1 / 6 / 2 / 7;
+    font-size: 2.2vh;
+    justify-self: end;
 }
 
 .menu .action-bar {
@@ -236,6 +249,24 @@ h3 {
     display: grid;
     grid-template-columns: 10fr repeat(3, 1fr);
     justify-items: end;
+    height: 100%;
+}
+
+.card button {
+    height: 1vh;
+    width: min-content;
+}
+
+.card .icon .favourite {
+    background-image: url(images/heart-svgrepo-com.svg) no-repeat;
+}
+
+.card .icon .watchlist {
+    background-image: url(images/eye-svgrepo-com.svg) no-repeat;
+}
+
+.card .icon .share {
+    background-image: url(images/share-svgrepo-com.svg) no-repeat;
 }
 
 .news {
