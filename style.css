@@ -71,6 +71,8 @@ h1, h2, h3, h4, h5, h6 {
     --gap-standard: 20px;
     --gap-large: 30px;
 
+    --icon-size: calc(var(--fs-h3) * 1.4);
+
     font-family: Raleway, Calibri, sans serif;
 }
 
@@ -125,8 +127,8 @@ h3 {
 }
 
 .sidebar img {
-    height: calc(var(--fs-h3) * 1.4);
-    width: calc(var(--fs-h3) * 1.4);
+    height: var(--icon-size);
+    width: var(--icon-size);
 }
 
 .sidebar h2,
@@ -138,12 +140,13 @@ h3 {
     display: grid;
     grid-template-rows: 1fr 1fr;
     grid-area: 1 / 2 / 2 / -1;
+    gap: var(--gap-standard);
     padding: var(--gap-large) calc(var(--gap-large) * 1.4) var(--gap-large) calc(var(--gap-large) * 1.4);
 }
 
 .menu .top-bar {
     display: grid;
-    grid-template-columns: 1fr 12fr 2fr 1fr 1fr 3fr;
+    grid-template-columns: auto 10fr 2fr repeat(3, auto);
     grid-area: 1 / 1 / 2 / -1;
     align-items: center;
     gap: var(--gap-standard);
@@ -168,8 +171,16 @@ h3 {
     grid-area: 1 / 4 / 2 / 5;
 }
 
+.top-bar .icon {
+    height: var(--icon-size);
+    width: var(--icon-size);
+    place-self: center;
+}
+
 .top-bar .avatar-small {
     grid-area: 1 / 5 / 2 / 6;
+    height: 5vh;
+    width: 5vh;
 }
 
 .top-bar h2 {
@@ -180,7 +191,7 @@ h3 {
 
 .menu .action-bar {
     display: grid;
-    grid-template-columns: 1fr 10fr 6fr;
+    grid-template-columns: 1fr 10fr auto;
     grid-area: 2 / 1 / 3 / -1;
     gap: var(--gap-standard);
 }
@@ -201,7 +212,7 @@ h3 {
 
 .action-bar .buttons {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, auto);
     grid-area: 1 / 3 / 2 / 4;
     gap: var(--gap-standard);
     place-items: center;
@@ -210,8 +221,14 @@ h3 {
 .action-bar button {
     background-color: var(--clr-primary);
     color: var(--clr-neutral);
-    height: min-content;
-    width: min-content;
+    font-size: var(--fs-h3);
+    font-weight: 600;
+    width: clamp(7.5vw, 10ch, 75px);
+    text-align: center;
+    border-color: #5057AF;
+    border-radius: 25px;
+    padding: 4px;
+    transition: all 0.3s ease;
 }
 
 .board {
