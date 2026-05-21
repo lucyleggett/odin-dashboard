@@ -80,7 +80,7 @@ h1, h2, h3, h4, h5, h6 {
     --gap-small: 10px;
     --gap-large: 30px;
 
-    --icon-size: calc(var(--fs-h3) * 1.4);
+    --icon-size: calc(var(--fs-h3) * 2);
 
     font-family: Raleway, Calibri, sans serif;
 }
@@ -115,6 +115,7 @@ h3 {
     background-color: var(--clr-primary);
     color: var(--clr-neutral);
     gap: var(--gap-standard);
+    padding-top: var(--gap-standard);
     padding-left: var(--gap-standard);
 }
 
@@ -150,7 +151,7 @@ h3 {
     grid-template-rows: 1fr 1fr;
     grid-area: 1 / 2 / 2 / -1;
     gap: var(--gap-standard);
-    padding: var(--gap-large) calc(var(--gap-large) * 1.4) var(--gap-large) calc(var(--gap-large) * 1.4);
+    padding: var(--gap-standard) calc(var(--gap-large) * 1.4) var(--gap-large) calc(var(--gap-large) * 1.4);
 }
 
 .menu .top-bar {
@@ -159,10 +160,6 @@ h3 {
     grid-area: 1 / 1 / 2 / -1;
     align-items: center;
     gap: var(--gap-standard);
-}
-
-.top-bar > #magnify {
-    grid-area: 1 / 1 / 2 / 2;
 }
 
 .top-bar input {
@@ -174,10 +171,6 @@ h3 {
     background-color: var(--clr-background);
     border: 1px solid var(--clr-background);
     box-shadow: none;
-}
-
-.top-bar > #notifications {
-    grid-area: 1 / 4 / 2 / 5;
 }
 
 .top-bar .icon {
@@ -293,31 +286,34 @@ h3 {
 }
 
 .card .icons {
-    display: grid;
-    grid-template-columns: 10fr repeat(3, 1fr);
-    justify-items: end;
+    display: flex;
+    justify-content: end;
     height: 100%;
+    margin-top: var(--gap-standard);
 }
 
-.card button {
-    height: 1vh;
-    width: min-content;
-    background-color: none;
+button.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
     border: none;
-    padding: 2px;
+    padding: 0;
     cursor: pointer;
+    margin-left: var(--gap-small);
+    width: calc(var(--icon-size) + 10px);
+    height: calc(var(--icon-size) + 10px);
+    border-radius: 50%;
 }
 
-.card .icon .favourite {
-    background-image: url(images/heart-svgrepo-com.svg) no-repeat;
+button.icon:hover {
+    background-color: var(--clr-accent);
 }
 
-.card .icon .watchlist {
-    background-image: url(images/eye-svgrepo-com.svg) no-repeat;
-}
-
-.card .icon .share {
-    background-image: url(images/share-svgrepo-com.svg) no-repeat;
+.card button img {
+    display: block;
+    height: var(--icon-size);
+    width: var(--icon-size);
 }
 
 .news {
