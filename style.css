@@ -99,8 +99,7 @@ h3 {
 
 .sidebar {
     display: grid;
-    grid-template-columns: 1fr 3fr;
-    grid-template-rows: 2fr repeat(12, 1fr) 6fr;
+    grid-template-rows: 1.5fr repeat(11, 1fr) 5fr;
     grid-area: 1 / 1 / -1 / 2;
     background-color: var(--clr-primary);
     color: var(--clr-neutral);
@@ -108,22 +107,31 @@ h3 {
     padding-left: var(--gap-standard);
 }
 
-.sidebar .header {
-    display: grid;
-    grid-template-columns: subgrid;
-    grid-area: 1 / 1 / 2 / 2;
+.sidebar .nav1 { grid-area: 1 / 1 / 2 / 3; }
+.sidebar .nav2 { grid-area: 3 / 1 / 4 / 3; }
+.sidebar .nav3 { grid-area: 4 / 1 / 5 / 3; }
+.sidebar .nav4 { grid-area: 5 / 1 / 6 / 3; }
+.sidebar .nav5 { grid-area: 6 / 1 / 7 / 3; }
+.sidebar .nav6 { grid-area: 7 / 1 / 8 / 3; }
+.sidebar .nav7 { grid-area: 8 / 1 / 9 / 3; }
+.sidebar .nav8 { grid-area: 10 / 1 / 11 / 3; }
+.sidebar .nav9 { grid-area: 11 / 1 / 12 / 3; }
+.sidebar .nav10 { grid-area: 12 / 1 / 13 / 3; }
+
+.sidebar > div {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
 }
 
-.sidebar .top-menu {
-    display: grid;
-    grid-template-columns: subgrid;
-    grid-area: 3 / 1 / 9 / 2;
+.sidebar img {
+    height: calc(var(--fs-h3) * 1.4);
+    width: calc(var(--fs-h3) * 1.4);
 }
 
-.sidebar .bottom-menu {
-    display: grid;
-    grid-template-columns: subgrid;
-    grid-area: 10 / 1 / 13 / 2;
+.sidebar h2,
+.sidebar h1 {
+    margin-left: var(--gap-standard);
 }
 
 .menu {
@@ -255,6 +263,10 @@ h3 {
 .card button {
     height: 1vh;
     width: min-content;
+    background-color: none;
+    border: none;
+    padding: 2px;
+    cursor: pointer;
 }
 
 .card .icon .favourite {
