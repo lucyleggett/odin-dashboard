@@ -189,6 +189,20 @@ h3 {
     width: 5vh;
 }
 
+button.avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    margin-left: var(--gap-small);
+    width: calc(5vh + 10px);
+    height: calc(5vh + 10px);
+    border-radius: 50%;
+}
+
 .top-bar h2 {
     grid-area: 1 / 6 / 2 / 7;
     font-size: 2.2vh;
@@ -226,11 +240,13 @@ h3 {
 }
 
 .action-bar button {
+    background: none;
+    border: none;
     background-color: var(--clr-primary);
     color: var(--clr-neutral);
     font-size: var(--fs-h3);
     font-weight: 600;
-    width: clamp(7.5vw, 10ch, 75px);
+    width: clamp(7vw, 10ch, 75px);
     text-align: center;
     border-color: #5057AF;
     border-radius: 25px;
