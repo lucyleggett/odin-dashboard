@@ -173,12 +173,6 @@ h3 {
     box-shadow: none;
 }
 
-.top-bar .icon {
-    height: var(--icon-size);
-    width: var(--icon-size);
-    place-self: center;
-}
-
 .avatar-small {
     grid-area: 1 / 5 / 2 / 6;
     height: 5vh;
