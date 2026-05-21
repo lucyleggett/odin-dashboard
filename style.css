@@ -76,6 +76,7 @@ h1, h2, h3, h4, h5, h6 {
     --fs-h3: 2vh;
 
     --gap-standard: 20px;
+    --gap-small: 10px;
     --gap-large: 30px;
 
     --icon-size: calc(var(--fs-h3) * 1.4);
@@ -251,8 +252,8 @@ h3 {
     display: grid;
     grid-template-rows: 1fr 19fr;
     grid-area: 1 / 1 / 3 / 2;
-    gap: var(--gap-standard);
     overflow: auto;
+    gap: var(--gap-small);
 }
 
 .card-container {
@@ -324,6 +325,7 @@ h3 {
 .announcements {
     display: grid;
     grid-area: 1 / 1 / 2 / 2;
+    gap: var(--gap-small);
 }
 
 .announcements .notices-container {
@@ -336,4 +338,14 @@ h3 {
 .trending {
     display: grid;
     grid-area: 2 / 1 / 3 / 2;
+    gap: var(--gap-small);
+}
+
+.notices-container,
+.topics-container {
+    background-color: var(--clr-neutral);
+    padding: var(--gap-large) var(--gap-standard);
+    border-color: transparent;
+    border-radius: 15px;
+    box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
 }
