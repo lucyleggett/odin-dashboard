@@ -73,7 +73,7 @@ h1, h2, h3, h4, h5, h6 {
     --fs-subtitle: 1.3vh;
     --fs-h1: 3vh;
     --fs-h2: 2.5vh;
-    --fs-h3: 2vh;
+    --fs-h3: 1.5vh;
 
     --gap-standard: 20px;
     --gap-small: 10px;
@@ -216,6 +216,7 @@ h3 {
     flex-direction: column;
     justify-content: center;
     align-items: left;
+    font-weight: 700;
 }
 
 .action-bar .buttons {
@@ -331,9 +332,18 @@ h3 {
 .announcements .notices-container {
     display: grid;
     grid-area: 2 / 1 / 3 / 2;
-    grid-template-rows: repeat(3, 1fr);
-    gap: var(--gap-standard);
+    grid-template-rows: repeat(3, auto);
+    gap: 1px;
+    background-color: #F3E96F;
 }
+
+.notice {
+    background-color: var(--clr-neutral);
+    padding: 10px 0 10px 0;
+}
+
+.notice h3 { font-size: var(--fs-h3);}
+.notice p { font-size: var(--fs-subtitle);}
 
 .trending {
     display: grid;
@@ -341,8 +351,8 @@ h3 {
     gap: var(--gap-small);
 }
 
-.notices-container,
-.topics-container {
+.topics-container,
+.notices-padding {
     background-color: var(--clr-neutral);
     padding: var(--gap-large) var(--gap-standard);
     border-color: transparent;
