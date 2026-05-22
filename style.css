@@ -115,10 +115,10 @@ h3 {
     color: var(--clr-neutral);
     gap: var(--gap-standard);
     padding-top: var(--gap-standard);
-    padding-left: var(--gap-standard);
+    padding-left: var(--gap-large);
     position: relative;
-    z-index: 1;
-    box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
+    z-index: 2;
+    box-shadow: rgba(9, 30, 66, 0.25) 4px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
 }
 
 .sidebar .nav1 { grid-area: 1 / 1 / 2 / 3; }
@@ -153,6 +153,8 @@ h3 {
     grid-template-rows: 1fr auto;
     grid-area: 1 / 2 / 2 / -1;
     padding: var(--gap-standard) calc(var(--gap-large) * 1.4) var(--gap-large) calc(var(--gap-large) * 1.4);
+    box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
+    z-index: 1;
 }
 
 .menu .top-bar {
@@ -171,7 +173,7 @@ h3 {
     border-radius: 20px;
     background-color: var(--clr-background);
     border: 1px solid var(--clr-background);
-    box-shadow: none;
+    box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
 }
 
 .top-bar button.icon {
@@ -250,6 +252,7 @@ button.avatar {
     border-radius: 25px;
     padding: 4px;
     transition: all 0.3s ease;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 8px;
 }
 
 .board {
@@ -276,6 +279,7 @@ button.avatar {
     gap: var(--gap-standard);
     overflow: auto;
     align-content: start;
+    padding-bottom: 10px;
 }
 
 .card {
@@ -338,6 +342,7 @@ button img {
     grid-area: 1 / 2 / 3 / 3;
     gap: var(--gap-standard);
     overflow: auto;
+    padding-bottom: 10px;
 }
 
 .announcements {
