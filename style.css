@@ -272,6 +272,8 @@ button.avatar {
     gap: var(--gap-small);
 }
 
+.projects h1 { padding-left: 8px; }
+
 .card-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -279,7 +281,7 @@ button.avatar {
     gap: var(--gap-standard);
     overflow: auto;
     align-content: start;
-    padding-bottom: 10px;
+    padding: 8px;
 }
 
 .card {
@@ -342,7 +344,7 @@ button img {
     grid-area: 1 / 2 / 3 / 3;
     gap: var(--gap-standard);
     overflow: auto;
-    padding-bottom: 10px;
+    padding: 8px;
 }
 
 .announcements {
