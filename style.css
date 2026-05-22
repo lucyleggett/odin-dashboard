@@ -68,13 +68,12 @@ h1, h2, h3, h4, h5, h6 {
     --clr-dark-font: black;
     --clr-body-font: rgb(128, 128, 128);
 
-    --fs-sidebar: 2rem;
-    --fs-body: 1.5vh;
-    --fs-subtitle: 1.3vh;
-    --fs-h1: 3vh;
-    --fs-h2: 2.5vh;
-    --fs-h3: 1.5vh;
-    --fs-h4: 1.5vh;
+    --fs-body: clamp(12px, 1.5vh, 18px);
+    --fs-subtitle: clamp(10px, 1.3vh, 15px);
+    --fs-h1: clamp(24px, 3vh, 36px);
+    --fs-h2: clamp(19px, 2.5vh, 29px);
+    --fs-h3: clamp(12px, 1.5vh, 18px);
+    --fs-h4: clamp(12px, 1.5vh, 18px);
 
     --gap-standard: 20px;
     --gap-small: 10px;
@@ -103,7 +102,7 @@ h3 {
 
 .container {
     display: grid;
-    grid-template-columns: 1fr 4fr;
+    grid-template-columns: 0.8fr 4fr;
     grid-template-rows: 1fr 2fr 2fr;
     height: 100vh;
 }
@@ -150,7 +149,6 @@ h3 {
     display: grid;
     grid-template-rows: 1fr 1fr;
     grid-area: 1 / 2 / 2 / -1;
-    gap: var(--gap-standard);
     padding: var(--gap-standard) calc(var(--gap-large) * 1.4) var(--gap-large) calc(var(--gap-large) * 1.4);
 }
 
@@ -201,7 +199,7 @@ button.avatar {
 
 .top-bar h2 {
     grid-area: 1 / 6 / 2 / 7;
-    font-size: 2.2vh;
+    font-size: clamp(18px, 2.2vh, 27px);
     justify-self: end;
 }
 
@@ -252,7 +250,7 @@ button.avatar {
 
 .board {
     display: grid;
-    grid-template: 1fr 1fr / 1fr clamp(25ch, 35%, 300px);
+    grid-template: auto 1fr / 1fr clamp(25ch, 35%, 300px);
     grid-area: 2 / 2 / 4 / 3;
     background-color: var(--clr-background);
     gap: var(--gap-large);
